@@ -34,3 +34,22 @@ Pendiente de ejecutar los comandos en nuestro equipo Ubuntu.
 ## Aprendizaje
 
 Pendiente de completar después de realizar la práctica.
+
+## Procedimiento
+
+1. Abrir una terminal en Ubuntu.
+2. Ejecutar el comando `whoami`.
+3. Ejecutar el comando `hostname`.
+4. Consultar la distribución con `lsb_release -a`.
+5. Consultar el kernel con `uname -r`.
+
+## Resultado esperado
+
+Obtener información básica del usuario, del equipo,
+de la distribución Linux y del kernel.
+
+## Aprendizaje
+
+Esta práctica permite identificar el entorno Linux
+y conocer los comandos básicos de reconocimiento
+del sistema.
