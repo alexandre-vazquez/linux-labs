@@ -13,6 +13,20 @@ Aprender a identificar el usuario, el nombre del equipo y la versión del sistem
 | `lsb_release -a` | Muestra información de la distribución Linux. |
 | `uname -r` | Muestra la versión del kernel. |
 
+## Conceptos importantes
+
+- **Sistema operativo:** software que gestiona el hardware
+  y permite ejecutar aplicaciones.
+
+- **Distribución Linux:** sistema operativo basado en Linux
+  que incluye el kernel y otras herramientas.
+
+- **Kernel:** núcleo del sistema operativo, encargado de
+  gestionar los recursos del hardware.
+
+- **Terminal:** interfaz que permite interactuar con el
+  sistema mediante comandos.
+
 ## Resultados
 
 Pendiente de ejecutar los comandos en nuestro equipo Ubuntu.
