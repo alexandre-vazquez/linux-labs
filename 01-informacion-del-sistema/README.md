@@ -48,7 +48,7 @@ Pendiente de completar después de realizar la práctica.
 Obtener información básica del usuario, del equipo,
 de la distribución Linux y del kernel.
 
-## Aprendizaje
+## Conclusiones
 
 Esta práctica permite identificar el entorno Linux
 y conocer los comandos básicos de reconocimiento
