@@ -27,3 +27,7 @@ Aprender y documentar tareas habituales de administración Linux mediante ejerci
 
 En construcción. Se irán incorporando prácticas a medida que se completen.
 
+## Control de versiones
+
+- Repositorio gestionado con Git.
+- Código y documentación alojados en GitHub.
